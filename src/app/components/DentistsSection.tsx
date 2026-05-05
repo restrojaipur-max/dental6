@@ -9,43 +9,43 @@ import { useLanguage } from '@/context/LanguageContext';
 import { getTranslations } from '@/lib/i18n';
 
 const dentists = [
-  {
-    slug: 'dr-mei-lin-tan',
-    name: 'Dr. Mei Lin Tan',
-    title: 'Principal Dentist & Oral Surgeon',
-    experience: '18 years',
-    education: 'NUS Faculty of Dentistry, M.Orth RCS Edinburgh',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1b53539c0-1766927211204.png',
-    tags: ['Implants', 'Surgery'],
-  },
-  {
-    slug: 'dr-rajesh-nair',
-    name: 'Dr. Rajesh Nair',
-    title: 'Specialist in Orthodontics',
-    experience: '12 years',
-    education: 'University of Melbourne, MFDS RCS Ireland',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_12ba666c3-1763296753231.png',
-    tags: ['Invisalign', 'Orthodontics'],
-  },
-  {
-    slug: 'dr-sarah-lim',
-    name: 'Dr. Sarah Lim',
-    title: 'Cosmetic & Restorative Dentist',
-    experience: '9 years',
-    education: "King's College London, GDC Registered",
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1a7c096b0-1763295573706.png',
-    tags: ['Cosmetic', 'Veneers'],
-  },
-  {
-    slug: 'dr-james-wong',
-    name: 'Dr. James Wong',
-    title: 'Paediatric & Family Dentist',
-    experience: '11 years',
-    education: 'NUS, Diploma in Child Dental Health',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_17ecaac96-1777955294142.png',
-    tags: ['Paediatric', 'Family'],
-  },
-];
+{
+  slug: 'dr-mei-lin-tan',
+  name: 'Dr. Mei Lin Tan',
+  title: 'Principal Dentist & Oral Surgeon',
+  experience: '18 years',
+  education: 'NUS Faculty of Dentistry, M.Orth RCS Edinburgh',
+  image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1b53539c0-1766927211204.png',
+  tags: ['Implants', 'Surgery']
+},
+{
+  slug: 'dr-rajesh-nair',
+  name: 'Dr. Rajesh Nair',
+  title: 'Specialist in Orthodontics',
+  experience: '12 years',
+  education: 'University of Melbourne, MFDS RCS Ireland',
+  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1a7889984-1763300946435.png",
+  tags: ['Invisalign', 'Orthodontics']
+},
+{
+  slug: 'dr-sarah-lim',
+  name: 'Dr. Sarah Lim',
+  title: 'Cosmetic & Restorative Dentist',
+  experience: '9 years',
+  education: "King's College London, GDC Registered",
+  image: "https://img.rocket.new/generatedImages/rocket_gen_img_14723756c-1763300179179.png",
+  tags: ['Cosmetic', 'Veneers']
+},
+{
+  slug: 'dr-james-wong',
+  name: 'Dr. James Wong',
+  title: 'Paediatric & Family Dentist',
+  experience: '11 years',
+  education: 'NUS, Diploma in Child Dental Health',
+  image: "https://img.rocket.new/generatedImages/rocket_gen_img_112211096-1777956835419.png",
+  tags: ['Paediatric', 'Family']
+}];
+
 
 export default function DentistsSection() {
   const { language } = useLanguage();
