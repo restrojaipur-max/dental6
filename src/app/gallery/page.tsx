@@ -114,7 +114,7 @@ const categoryColors: Record<string, string> = {
 };
 
 // ─── Interactive Before/After Slider ────────────────────────────────────────
-function BeforeAfterSlider({ item, beforeLabel = 'BEFORE', afterLabel = 'AFTER', dragHint = '← Drag to compare →' }: {item: Transformation; beforeLabel?: string; afterLabel?: string; dragHint?: string;}) {
+function BeforeAfterSlider({ item, beforeLabel = 'BEFORE', afterLabel = 'AFTER', dragHint = '← Drag to compare →' }: {item: Transformation;beforeLabel?: string;afterLabel?: string;dragHint?: string;}) {
   const [sliderPos, setSliderPos] = useState(50);
   const [isDragging, setIsDragging] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -229,7 +229,7 @@ function BeforeAfterSlider({ item, beforeLabel = 'BEFORE', afterLabel = 'AFTER',
 }
 
 // ─── Gallery Card ────────────────────────────────────────────────────────────
-function GalleryCard({ item, index, beforeLabel, afterLabel, dragHint }: {item: Transformation; index: number; beforeLabel?: string; afterLabel?: string; dragHint?: string;}) {
+function GalleryCard({ item, index, beforeLabel, afterLabel, dragHint }: {item: Transformation;index: number;beforeLabel?: string;afterLabel?: string;dragHint?: string;}) {
   const [visible, setVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
@@ -308,9 +308,9 @@ export default function GalleryPage() {
 
   const categories = [t.gallery.filterAll, 'Implants', 'Whitening', 'Veneers', 'Orthodontics', 'Restorations', 'Gum Care'];
 
-  const filtered = activeCategory === t.gallery.filterAll
-    ? transformations
-    : transformations.filter((item) => item.category === activeCategory);
+  const filtered = activeCategory === t.gallery.filterAll ?
+  transformations :
+  transformations.filter((item) => item.category === activeCategory);
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
@@ -320,9 +320,9 @@ export default function GalleryPage() {
       {/* ── Hero ── */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute -top-32 -left-32 w-[500px] h-[500px] rounded-full opacity-10 blob-1"
-          style={{ background: 'radial-gradient(circle, #4ABFB5 0%, #1A3C5E 70%)' }} />
+        style={{ background: 'radial-gradient(circle, #4ABFB5 0%, #1A3C5E 70%)' }} />
         <div className="absolute -bottom-20 -right-20 w-[400px] h-[400px] rounded-full opacity-10 blob-2"
-          style={{ background: 'radial-gradient(circle, #1A3C5E 0%, #4ABFB5 70%)' }} />
+        style={{ background: 'radial-gradient(circle, #1A3C5E 0%, #4ABFB5 70%)' }} />
 
         <div className="max-w-5xl mx-auto px-4 relative z-10 text-center">
           <div
@@ -353,15 +353,15 @@ export default function GalleryPage() {
             className="flex flex-wrap justify-center gap-6 mt-10"
             style={{ opacity: visibleHero ? 1 : 0, transform: visibleHero ? 'translateY(0)' : 'translateY(20px)', transition: 'all 0.7s cubic-bezier(0.22,1,0.36,1) 0.3s' }}>
             {[
-              { value: '2,400+', label: 'Smiles Transformed' },
-              { value: '6', label: 'Treatment Types' },
-              { value: '98%', label: 'Patient Satisfaction' },
-            ].map((stat) => (
-              <div key={stat.label} className="bg-white/80 backdrop-blur-sm border border-border rounded-2xl px-6 py-4 shadow-sm">
+            { value: '2,400+', label: 'Smiles Transformed' },
+            { value: '6', label: 'Treatment Types' },
+            { value: '98%', label: 'Patient Satisfaction' }].
+            map((stat) =>
+            <div key={stat.label} className="bg-white/80 backdrop-blur-sm border border-border rounded-2xl px-6 py-4 shadow-sm">
                 <div className="text-2xl font-bold text-primary" style={{ fontFamily: 'var(--font-fraunces)' }}>{stat.value}</div>
                 <div className="text-muted-foreground text-sm mt-0.5">{stat.label}</div>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -370,23 +370,23 @@ export default function GalleryPage() {
       <section className="sticky top-[72px] z-30 bg-background/90 backdrop-blur-xl border-b border-border py-4 shadow-sm">
         <div className="max-w-6xl mx-auto px-4">
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-hide">
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                onClick={() => setActiveCategory(cat)}
-                className={`flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-                  activeCategory === cat
-                    ? 'bg-primary text-white shadow-md scale-105'
-                    : 'bg-white text-foreground/70 border border-border hover:border-primary/30 hover:text-primary hover:bg-secondary/50'
-                }`}>
+            {categories.map((cat) =>
+            <button
+              key={cat}
+              onClick={() => setActiveCategory(cat)}
+              className={`flex-shrink-0 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
+              activeCategory === cat ?
+              'bg-primary text-white shadow-md scale-105' :
+              'bg-white text-foreground/70 border border-border hover:border-primary/30 hover:text-primary hover:bg-secondary/50'}`
+              }>
                 {cat}
-                {cat !== t.gallery.filterAll && (
-                  <span className={`ml-1.5 text-xs ${activeCategory === cat ? 'opacity-70' : 'opacity-50'}`}>
+                {cat !== t.gallery.filterAll &&
+              <span className={`ml-1.5 text-xs ${activeCategory === cat ? 'opacity-70' : 'opacity-50'}`}>
                     ({transformations.filter((item) => item.category === cat).length})
                   </span>
-                )}
+              }
               </button>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -406,18 +406,18 @@ export default function GalleryPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filtered.map((item, i) => (
-              <GalleryCard key={item.id} item={item} index={i} beforeLabel={t.gallery.before} afterLabel={t.gallery.after} dragHint={t.gallery.dragToCompare} />
-            ))}
+            {filtered.map((item, i) =>
+            <GalleryCard key={item.id} item={item} index={i} beforeLabel={t.gallery.before} afterLabel={t.gallery.after} dragHint={t.gallery.dragToCompare} />
+            )}
           </div>
 
-          {filtered.length === 0 && (
-            <div className="text-center py-24">
+          {filtered.length === 0 &&
+          <div className="text-center py-24">
               <div className="text-6xl mb-4">🦷</div>
               <h3 className="text-xl font-bold text-primary mb-2">No results found</h3>
               <p className="text-muted-foreground">Try selecting a different treatment category.</p>
             </div>
-          )}
+          }
         </div>
       </section>
 
@@ -428,9 +428,9 @@ export default function GalleryPage() {
             className="relative overflow-hidden rounded-3xl p-10 md:p-14 text-center"
             style={{ background: 'linear-gradient(135deg, #1A3C5E 0%, #0F2A42 50%, #1A3C5E 100%)' }}>
             <div className="absolute top-0 right-0 w-64 h-64 rounded-full opacity-10 blob-1"
-              style={{ background: 'radial-gradient(circle, #4ABFB5, transparent)' }} />
+            style={{ background: 'radial-gradient(circle, #4ABFB5, transparent)' }} />
             <div className="absolute bottom-0 left-0 w-48 h-48 rounded-full opacity-10 blob-2"
-              style={{ background: 'radial-gradient(circle, #4ABFB5, transparent)' }} />
+            style={{ background: 'radial-gradient(circle, #4ABFB5, transparent)' }} />
 
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 bg-accent/20 text-accent border border-accent/30 px-4 py-2 rounded-full text-sm font-semibold mb-6">
@@ -463,6 +463,6 @@ export default function GalleryPage() {
       </section>
 
       <Footer />
-    </div>
-  );
+    </div>);
+
 }

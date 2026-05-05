@@ -106,30 +106,30 @@ export default function AboutSection() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {t.about.equipment.map((item, i) => (
-                <div
-                  key={item.title}
-                  className="about-reveal group p-5 rounded-2xl border border-border bg-background hover:bg-secondary hover:border-accent/30 transition-all duration-300 hover:-translate-y-0.5"
-                  style={{
-                    opacity: 0,
-                    transform: 'translateY(28px)',
-                    transition: 'opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1), background 0.3s, border-color 0.3s',
-                    transitionDelay: `${(i + 2) * 0.08}s`,
-                  }}>
+              {t.about.equipment.map((item, i) =>
+              <div
+                key={item.title}
+                className="about-reveal group p-5 rounded-2xl border border-border bg-background hover:bg-secondary hover:border-accent/30 transition-all duration-300 hover:-translate-y-0.5"
+                style={{
+                  opacity: 0,
+                  transform: 'translateY(28px)',
+                  transition: 'opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1), background 0.3s, border-color 0.3s',
+                  transitionDelay: `${(i + 2) * 0.08}s`
+                }}>
                   <div className="w-10 h-10 rounded-xl bg-primary/8 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
                     <Icon
-                      name={equipmentIcons[i] as Parameters<typeof Icon>[0]['name']}
-                      size={20}
-                      className="text-primary group-hover:text-accent transition-colors" />
+                    name={equipmentIcons[i] as Parameters<typeof Icon>[0]['name']}
+                    size={20}
+                    className="text-primary group-hover:text-accent transition-colors" />
                   </div>
                   <h4 className="font-bold text-sm text-primary mb-1.5">{item.title}</h4>
                   <p className="text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
-              ))}
+              )}
             </div>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 }

@@ -52,29 +52,11 @@ const dentistsData: DentistData[] = [
   'Diploma in Implantology, ITI Singapore',
   'Fellow, Academy of Medicine Singapore',
   'Registered with Singapore Dental Council'],
-
   expertise: [
-  {
-    area: 'Dental Implants',
-    description: 'Full-arch and single-tooth implant placement using guided surgery technology for precise, minimally invasive outcomes.',
-    icon: 'SparklesIcon'
-  },
-  {
-    area: 'Complex Extractions',
-    description: 'Surgical removal of impacted wisdom teeth, retained roots, and complex multi-rooted teeth with minimal discomfort.',
-    icon: 'ShieldCheckIcon'
-  },
-  {
-    area: 'Bone Grafting',
-    description: 'Advanced bone augmentation procedures to restore jaw volume and prepare sites for implant placement.',
-    icon: 'BeakerIcon'
-  },
-  {
-    area: 'Sinus Lifts',
-    description: 'Maxillary sinus augmentation to create adequate bone height for upper jaw implants.',
-    icon: 'AcademicCapIcon'
-  }],
-
+  { area: 'Dental Implants', description: 'Full-arch and single-tooth implant placement using guided surgery technology for precise, minimally invasive outcomes.', icon: 'SparklesIcon' },
+  { area: 'Complex Extractions', description: 'Surgical removal of impacted wisdom teeth, retained roots, and complex multi-rooted teeth with minimal discomfort.', icon: 'ShieldCheckIcon' },
+  { area: 'Bone Grafting', description: 'Advanced bone augmentation procedures to restore jaw volume and prepare sites for implant placement.', icon: 'BeakerIcon' },
+  { area: 'Sinus Lifts', description: 'Maxillary sinus augmentation to create adequate bone height for upper jaw implants.', icon: 'AcademicCapIcon' }],
   languages: ['English', 'Mandarin', 'Cantonese'],
   availability: 'Mon – Fri: 9am – 6pm',
   funFact: 'Dr. Tan volunteers at community dental outreach programmes every quarter, providing free dental screenings to seniors.',
@@ -83,7 +65,6 @@ const dentistsData: DentistData[] = [
   'Over 2,000 successful implant placements',
   'Published researcher in implant biomechanics',
   'Mentor for NUS dental students since 2015'],
-
   accentColor: '#4ABFB5',
   stat1Label: 'Implants Placed',
   stat1Value: '2,000+',
@@ -97,7 +78,7 @@ const dentistsData: DentistData[] = [
   speciality: 'Invisalign & Braces',
   experience: '12 years',
   education: 'University of Melbourne, MFDS RCS Ireland',
-  image: "https://images.unsplash.com/photo-1577812566096-eba4b200638c",
+  image: "https://img.rocket.new/generatedImages/rocket_gen_img_1c667b37f-1770508058361.png",
   tags: ['Invisalign', 'Orthodontics', 'Braces'],
   bio: 'Dr. Rajesh Nair is a passionate orthodontist who believes that a well-aligned smile is both a health investment and a confidence booster. After graduating from the University of Melbourne, he earned his Membership of the Faculty of Dental Surgery from the Royal College of Surgeons Ireland. With 12 years of dedicated orthodontic practice, Dr. Nair is an Invisalign Platinum Provider and has treated patients ranging from children to adults, tailoring each treatment plan to individual lifestyle needs.',
   qualifications: [
@@ -106,29 +87,11 @@ const dentistsData: DentistData[] = [
   'Invisalign Platinum Provider Certification',
   'Diploma in Orthodontics, Singapore',
   'Registered with Singapore Dental Council'],
-
   expertise: [
-  {
-    area: 'Invisalign Clear Aligners',
-    description: 'Custom-designed clear aligner therapy for mild to complex cases, with digital treatment planning and 3D outcome previews.',
-    icon: 'SparklesIcon'
-  },
-  {
-    area: 'Metal & Ceramic Braces',
-    description: 'Traditional and aesthetic bracket systems for precise tooth movement, suitable for all ages and case complexities.',
-    icon: 'WrenchScrewdriverIcon'
-  },
-  {
-    area: 'Retainers & Retention',
-    description: 'Custom fixed and removable retainers to maintain your results long-term after active orthodontic treatment.',
-    icon: 'ShieldCheckIcon'
-  },
-  {
-    area: 'Early Interceptive Orthodontics',
-    description: 'Proactive treatment for children aged 7–12 to guide jaw development and reduce the need for complex treatment later.',
-    icon: 'HeartIcon'
-  }],
-
+  { area: 'Invisalign Clear Aligners', description: 'Custom-designed clear aligner therapy for mild to complex cases, with digital treatment planning and 3D outcome previews.', icon: 'SparklesIcon' },
+  { area: 'Metal & Ceramic Braces', description: 'Traditional and aesthetic bracket systems for precise tooth movement, suitable for all ages and case complexities.', icon: 'WrenchScrewdriverIcon' },
+  { area: 'Retainers & Retention', description: 'Custom fixed and removable retainers to maintain your results long-term after active orthodontic treatment.', icon: 'ShieldCheckIcon' },
+  { area: 'Early Interceptive Orthodontics', description: 'Proactive treatment for children aged 7–12 to guide jaw development and reduce the need for complex treatment later.', icon: 'HeartIcon' }],
   languages: ['English', 'Tamil', 'Hindi', 'Malay'],
   availability: 'Mon, Wed, Fri: 10am – 7pm | Sat: 9am – 2pm',
   funFact: 'Dr. Nair completed a marathon in under 4 hours and applies the same discipline and patience to every orthodontic case.',
@@ -137,7 +100,6 @@ const dentistsData: DentistData[] = [
   'Over 800 Invisalign cases completed',
   'Speaker at Asia Pacific Orthodontic Conference 2022',
   'Voted "Most Patient Dentist" by clinic patients 3 years running'],
-
   accentColor: '#4ABFB5',
   stat1Label: 'Invisalign Cases',
   stat1Value: '800+',
@@ -160,29 +122,11 @@ const dentistsData: DentistData[] = [
   'Diploma in Aesthetic Dentistry, AADFA',
   'Certified in Digital Smile Design (DSD)',
   'Registered with Singapore Dental Council'],
-
   expertise: [
-  {
-    area: 'Porcelain Veneers',
-    description: 'Ultra-thin, custom-crafted porcelain veneers designed using digital smile planning for a natural, luminous result.',
-    icon: 'SparklesIcon'
-  },
-  {
-    area: 'Teeth Whitening',
-    description: 'In-chair and take-home whitening systems calibrated to your enamel sensitivity for safe, lasting brightness.',
-    icon: 'SunIcon'
-  },
-  {
-    area: 'Composite Bonding',
-    description: 'Chairside tooth-coloured resin sculpting to repair chips, close gaps, and reshape teeth in a single visit.',
-    icon: 'PaintBrushIcon'
-  },
-  {
-    area: 'Smile Makeovers',
-    description: 'Comprehensive multi-treatment smile transformations combining veneers, whitening, bonding, and gum contouring.',
-    icon: 'StarIcon'
-  }],
-
+  { area: 'Porcelain Veneers', description: 'Ultra-thin, custom-crafted porcelain veneers designed using digital smile planning for a natural, luminous result.', icon: 'SparklesIcon' },
+  { area: 'Teeth Whitening', description: 'In-chair and take-home whitening systems calibrated to your enamel sensitivity for safe, lasting brightness.', icon: 'SunIcon' },
+  { area: 'Composite Bonding', description: 'Chairside tooth-coloured resin sculpting to repair chips, close gaps, and reshape teeth in a single visit.', icon: 'PaintBrushIcon' },
+  { area: 'Smile Makeovers', description: 'Comprehensive multi-treatment smile transformations combining veneers, whitening, bonding, and gum contouring.', icon: 'StarIcon' }],
   languages: ['English', 'Mandarin', 'Hokkien'],
   availability: 'Tue – Sat: 9am – 6pm',
   funFact: 'Dr. Lim is an amateur watercolour artist — a hobby she says sharpens the same attention to colour and proportion she uses in smile design.',
@@ -191,7 +135,6 @@ const dentistsData: DentistData[] = [
   'Featured in Singapore Tatler Beauty Guide 2023',
   'Over 500 veneer cases with 5-star patient reviews',
   'Lecturer in Aesthetic Dentistry, SDC CPD Programme'],
-
   accentColor: '#4ABFB5',
   stat1Label: 'Veneer Cases',
   stat1Value: '500+',
@@ -214,29 +157,11 @@ const dentistsData: DentistData[] = [
   'Advanced Paediatric Behaviour Management Certificate',
   'Certified in Nitrous Oxide Sedation for Children',
   'Registered with Singapore Dental Council'],
-
   expertise: [
-  {
-    area: 'Paediatric Dentistry',
-    description: 'Comprehensive dental care for children from infancy through adolescence, including preventive, restorative, and emergency treatment.',
-    icon: 'HeartIcon'
-  },
-  {
-    area: 'Fissure Sealants & Fluoride',
-    description: 'Preventive treatments to protect developing teeth from decay, applied gently and quickly in a single appointment.',
-    icon: 'ShieldCheckIcon'
-  },
-  {
-    area: 'Family Dentistry',
-    description: 'Holistic dental care for the whole family under one roof — from toddlers to grandparents — with coordinated appointment scheduling.',
-    icon: 'UserGroupIcon'
-  },
-  {
-    area: 'Dental Anxiety Management',
-    description: 'Specialised techniques including distraction therapy, tell-show-do, and nitrous oxide sedation for anxious young patients.',
-    icon: 'FaceSmileIcon'
-  }],
-
+  { area: 'Paediatric Dentistry', description: 'Comprehensive dental care for children from infancy through adolescence, including preventive, restorative, and emergency treatment.', icon: 'HeartIcon' },
+  { area: 'Fissure Sealants & Fluoride', description: 'Preventive treatments to protect developing teeth from decay, applied gently and quickly in a single appointment.', icon: 'ShieldCheckIcon' },
+  { area: 'Family Dentistry', description: 'Holistic dental care for the whole family under one roof — from toddlers to grandparents — with coordinated appointment scheduling.', icon: 'UserGroupIcon' },
+  { area: 'Dental Anxiety Management', description: 'Specialised techniques including distraction therapy, tell-show-do, and nitrous oxide sedation for anxious young patients.', icon: 'FaceSmileIcon' }],
   languages: ['English', 'Mandarin', 'Malay'],
   availability: 'Mon – Thu: 9am – 6pm | Sat: 9am – 1pm',
   funFact: 'Dr. Wong has a collection of over 50 different flavoured dental polishing pastes — he lets kids pick their favourite flavour at every visit.',
@@ -245,7 +170,6 @@ const dentistsData: DentistData[] = [
   'School dental health educator for 6 primary schools',
   'Trained in Special Needs Dentistry (SND)',
   'Parent-voted "Most Child-Friendly Dentist" 4 consecutive years'],
-
   accentColor: '#4ABFB5',
   stat1Label: 'Schools Served',
   stat1Value: '6',
@@ -274,7 +198,6 @@ function AnimatedCounter({ value, label }: {value: string;label: string;}) {
       <p className="text-3xl sm:text-4xl font-bold text-white leading-none">{value}</p>
       <p className="text-white/50 text-xs font-semibold uppercase tracking-widest mt-1">{label}</p>
     </div>);
-
 }
 
 function RevealSection({ children, className = '', delay = 0 }: {children: React.ReactNode;className?: string;delay?: number;}) {
@@ -301,10 +224,8 @@ function RevealSection({ children, className = '', delay = 0 }: {children: React
         transform: visible ? 'translateY(0)' : 'translateY(28px)',
         transition: `opacity 0.8s cubic-bezier(0.22,1,0.36,1) ${delay}ms, transform 0.8s cubic-bezier(0.22,1,0.36,1) ${delay}ms`
       }}>
-      
       {children}
     </div>);
-
 }
 
 export default function DentistPage({ params }: {params: Promise<{slug: string;}>;}) {
@@ -319,8 +240,8 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
   const [heroVisible, setHeroVisible] = useState(false);
 
   useEffect(() => {
-    const t = setTimeout(() => setHeroVisible(true), 80);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => setHeroVisible(true), 80);
+    return () => clearTimeout(timer);
   }, []);
 
   const otherDentists = dentistsData.filter((d) => d.slug !== slug);
@@ -333,22 +254,18 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
         {/* ── HERO ─────────────────────────────────────────────── */}
         <section className="relative min-h-[100svh] flex flex-col justify-end bg-primary overflow-hidden">
 
-          {/* Layered background blobs */}
           <div className="absolute inset-0 pointer-events-none">
             <div className="blob-1 absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full bg-accent/10 blur-[100px]" />
             <div className="blob-2 absolute -bottom-20 -right-20 w-[500px] h-[500px] rounded-full bg-accent/8 blur-[120px]" />
             <div className="blob-3 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full bg-white/3 blur-[80px]" />
           </div>
 
-          {/* Tooth decorations */}
           <ToothDecoration size={260} color="#ffffff" className="absolute -top-8 right-8 opacity-[0.025] tooth-float" style={{ '--rot': '18deg' } as React.CSSProperties} />
           <ToothDecoration size={140} color="#4ABFB5" className="absolute bottom-40 left-6 opacity-[0.06] tooth-float-slow" style={{ '--rot': '-12deg' } as React.CSSProperties} />
           <ToothDecoration size={80} color="#ffffff" className="absolute top-40 left-1/3 opacity-[0.04] tooth-float" style={{ '--rot': '30deg' } as React.CSSProperties} />
 
-          {/* Noise texture overlay */}
           <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 256 256\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noise\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.9\' numOctaves=\'4\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noise)\'/%3E%3C/svg%3E")', backgroundSize: '200px' }} />
 
-          {/* Full-bleed photo — desktop right side */}
           <div className="absolute inset-0 lg:left-[45%] overflow-hidden">
             <div className="relative w-full h-full">
               <AppImage
@@ -358,15 +275,11 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 priority />
-              
-              {/* Gradient fade left */}
               <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent lg:via-primary/40" />
-              {/* Gradient fade bottom */}
               <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/30 to-transparent" />
             </div>
           </div>
 
-          {/* Hero content */}
           <div
             ref={heroRef}
             className="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 pb-16 pt-36"
@@ -375,7 +288,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
               transform: heroVisible ? 'translateY(0)' : 'translateY(24px)',
               transition: 'opacity 0.9s cubic-bezier(0.22,1,0.36,1), transform 0.9s cubic-bezier(0.22,1,0.36,1)'
             }}>
-            
+
             {/* Breadcrumb */}
             <div className="flex items-center gap-2 mb-8 flex-wrap">
               <Link href="/" className="text-white/40 hover:text-white/80 text-xs font-semibold uppercase tracking-wider transition-colors">Home</Link>
@@ -411,7 +324,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                     <Icon name="ClockIcon" size={15} className="text-accent" />
                   </div>
                   <div>
-                  <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.experience}</p>
+                    <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.experience}</p>
                     <p className="text-white font-bold text-sm">{dentist.experience}</p>
                   </div>
                 </div>
@@ -420,7 +333,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                     <Icon name="LanguageIcon" size={15} className="text-accent" />
                   </div>
                   <div>
-                  <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.languages}</p>
+                    <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.languages}</p>
                     <p className="text-white font-bold text-sm">{dentist.languages.join(' · ')}</p>
                   </div>
                 </div>
@@ -429,7 +342,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                     <Icon name="CalendarDaysIcon" size={15} className="text-accent" />
                   </div>
                   <div>
-                  <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.availability}</p>
+                    <p className="text-white/40 text-[10px] uppercase tracking-widest font-bold">{t.dentistPage.availability}</p>
                     <p className="text-white font-bold text-xs leading-snug max-w-[180px]">{dentist.availability}</p>
                   </div>
                 </div>
@@ -440,7 +353,6 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 <a
                   href="/#contact"
                   className="group inline-flex items-center gap-2.5 bg-accent text-white px-7 py-4 rounded-full font-bold text-sm hover:bg-accent/90 transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg shadow-accent/30">
-                  
                   <Icon name="CalendarDaysIcon" size={16} />
                   {t.dentistPage.bookWith} {dentist.name.split(' ')[1]}
                   <span className="group-hover:translate-x-1 transition-transform duration-200">→</span>
@@ -448,18 +360,17 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 <a
                   href="/#contact"
                   className="inline-flex items-center gap-2 border border-white/20 text-white/80 hover:text-white hover:border-white/40 px-6 py-4 rounded-full font-semibold text-sm transition-all duration-300 backdrop-blur-sm">
-                  
                   <Icon name="PhoneIcon" size={15} />
-                  Call Clinic
+                  {t.dentistPage.callClinic}
                 </a>
               </div>
             </div>
 
-            {/* Stats row — bottom */}
+            {/* Stats row */}
             <div className="mt-14 pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-xl">
               <AnimatedCounter value={dentist.stat1Value} label={dentist.stat1Label} />
               <AnimatedCounter value={dentist.stat2Value} label={dentist.stat2Label} />
-              <AnimatedCounter value={dentist.qualifications.length.toString()} label={language === 'it' ? 'Credenziali' : 'Credentials'} />
+              <AnimatedCounter value={dentist.qualifications.length.toString()} label={t.dentistPage.credentials} />
               <AnimatedCounter value={dentist.languages.length.toString()} label={t.dentistPage.languages} />
             </div>
           </div>
@@ -467,7 +378,6 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
 
         {/* ── BIO + QUALIFICATIONS ──────────────────────────────── */}
         <section className="py-20 sm:py-28 px-5 sm:px-8 bg-white relative overflow-hidden">
-          {/* Decorative circle */}
           <div className="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full border border-accent/8 pointer-events-none" />
           <div className="absolute -top-20 -right-20 w-[300px] h-[300px] rounded-full border border-accent/6 pointer-events-none" />
 
@@ -478,10 +388,10 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
               <RevealSection className="lg:col-span-7" delay={0}>
                 <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.3em] text-accent mb-5">
                   <span className="w-6 h-px bg-accent" />
-                  About
+                  {t.dentistPage.about}
                 </span>
                 <h2 className="text-[clamp(1.9rem,4vw,3rem)] font-bold tracking-tighter text-primary mb-6 leading-tight">
-                  Meet <span className="font-serif italic text-accent">{dentist.name.split(' ')[1]}</span>
+                  {t.dentistPage.meet} <span className="font-serif italic text-accent">{dentist.name.split(' ')[1]}</span>
                 </h2>
                 <p className="text-foreground/65 leading-[1.85] text-base sm:text-[17px]">{dentist.bio}</p>
 
@@ -493,7 +403,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                       <Icon name="LightBulbIcon" size={20} className="text-accent" />
                     </div>
                     <div>
-                      <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-accent mb-2">Did you know?</p>
+                      <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-accent mb-2">{t.dentistPage.didYouKnow}</p>
                       <p className="text-sm text-foreground/65 leading-relaxed">{dentist.funFact}</p>
                     </div>
                   </div>
@@ -505,7 +415,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                     <Icon name="AcademicCapIcon" size={18} className="text-primary" />
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mb-0.5">Education</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mb-0.5">{t.dentistPage.education}</p>
                     <p className="text-sm font-semibold text-primary">{dentist.education}</p>
                   </div>
                 </div>
@@ -568,37 +478,30 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 {t.dentistPage.areasOfExpertise}
               </span>
               <h2 className="text-[clamp(2rem,5vw,3.2rem)] font-bold tracking-tighter text-primary mb-3 leading-tight">
-                {language === 'it' ? 'Aree di' : 'Areas of'}{' '}
-                <span className="font-serif italic text-accent">{language === 'it' ? 'competenza.' : 'expertise.'}</span>
+                {t.dentistPage.areasOf}{' '}
+                <span className="font-serif italic text-accent">{t.dentistPage.expertise}</span>
               </h2>
               <p className="text-muted-foreground text-base mb-12 max-w-lg">
-                {dentist.name.split(' ')[1]} {language === 'it' ? 'porta una conoscenza approfondita in queste discipline cliniche.' : 'brings deep, focused knowledge across these clinical disciplines.'}
+                {dentist.name.split(' ')[1]} {t.dentistPage.bringsDeepKnowledge}
               </p>
             </RevealSection>
 
-            {/* Bento grid — varied sizes */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {dentist.expertise.map((item, i) =>
               <RevealSection
                 key={i}
                 delay={i * 80}
                 className={i === 0 ? 'sm:col-span-2 lg:col-span-2' : ''}>
-                
                   <div
                   className={`group relative overflow-hidden rounded-3xl border border-border bg-white hover:shadow-xl hover:shadow-primary/8 hover:-translate-y-1.5 transition-all duration-500 ${
                   i === 0 ? 'p-8 sm:p-10' : 'p-7'}`
                   }>
-                  
-                    {/* Hover shimmer */}
                     <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
                       <div className="absolute inset-0 bg-gradient-to-br from-accent/4 via-transparent to-transparent" />
                     </div>
-
-                    {/* Number */}
                     <span className="absolute top-5 right-6 text-[clamp(3rem,6vw,5rem)] font-bold text-primary/4 leading-none select-none">
                       {String(i + 1).padStart(2, '0')}
                     </span>
-
                     <div className="relative z-10">
                       <div className={`${i === 0 ? 'w-14 h-14' : 'w-11 h-11'} rounded-2xl bg-accent/10 flex items-center justify-center mb-5 group-hover:bg-accent/20 group-hover:scale-110 transition-all duration-300`}>
                         <Icon name={item.icon as any} size={i === 0 ? 26 : 20} className="text-accent" />
@@ -615,7 +518,6 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
 
         {/* ── CTA BAND ─────────────────────────────────────────── */}
         <section className="relative overflow-hidden">
-          {/* Diagonal split background */}
           <div className="absolute inset-0 bg-primary" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg, #1A3C5E 0%, #0d2540 50%, #1a4a5e 100%)' }} />
           <div className="blob-1 absolute -top-20 -left-20 w-80 h-80 rounded-full bg-accent/15 blur-[80px]" />
@@ -630,14 +532,14 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 <div className="flex-1 text-center lg:text-left">
                   <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.3em] text-accent mb-5">
                     <span className="w-4 h-px bg-accent" />
-                    {language === 'it' ? 'Prenota una Consulenza' : 'Book a Consultation'}
+                    {t.dentistPage.bookConsultation}
                   </span>
                   <h2 className="text-[clamp(2rem,5vw,3.4rem)] font-bold tracking-tighter text-white mb-4 leading-tight">
-                    {language === 'it' ? 'Pronto a incontrare' : 'Ready to meet'}<br />
+                    {t.dentistPage.readyToMeet}<br />
                     <span className="font-serif italic text-accent">{dentist.name.split(' ')[1]}?</span>
                   </h2>
                   <p className="text-white/55 text-base leading-relaxed max-w-md mx-auto lg:mx-0">
-                    {dentist.name.split(' ')[1]} {language === 'it' ? 'si prenderà il tempo per capire le tue esigenze e creare un piano di trattamento personalizzato per te.' : 'will take the time to understand your needs and craft a personalised treatment plan just for you.'}
+                    {dentist.name.split(' ')[1]} {t.dentistPage.willTakeTime}
                   </p>
                 </div>
 
@@ -645,7 +547,6 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                   <a
                     href="/#contact"
                     className="group inline-flex items-center justify-center gap-2.5 bg-accent text-white px-8 py-4 rounded-full font-bold text-sm hover:bg-accent/90 transition-all duration-300 hover:scale-105 active:scale-95 shadow-xl shadow-accent/30 whitespace-nowrap">
-                    
                     <Icon name="CalendarDaysIcon" size={16} />
                     {t.dentistPage.bookAppointment}
                     <span className="group-hover:translate-x-1 transition-transform duration-200">→</span>
@@ -653,9 +554,8 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                   <a
                     href="/#contact"
                     className="inline-flex items-center justify-center gap-2 border border-white/20 text-white/80 hover:text-white hover:border-white/40 px-7 py-4 rounded-full font-semibold text-sm transition-all duration-300 whitespace-nowrap">
-                    
                     <Icon name="ChatBubbleLeftRightIcon" size={15} />
-                    Send a Message
+                    {t.dentistPage.sendMessage}
                   </a>
                 </div>
               </div>
@@ -674,7 +574,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                 {t.dentistPage.meetOurTeam}
               </span>
               <h2 className="text-[clamp(1.8rem,4vw,2.8rem)] font-bold tracking-tighter text-primary mb-12 leading-tight">
-                {language === 'it' ? 'Incontra il resto del' : 'Meet the rest of the'} <span className="font-serif italic text-accent">{language === 'it' ? 'team.' : 'team.'}</span>
+                {t.dentistPage.meetRestOf} <span className="font-serif italic text-accent">{t.dentistPage.team}</span>
               </h2>
             </RevealSection>
 
@@ -684,8 +584,6 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                   <Link
                   href={`/dentists/${d.slug}`}
                   className="group block relative overflow-hidden rounded-3xl border border-border bg-background hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-500">
-                  
-                    {/* Photo */}
                     <div className="relative h-52 overflow-hidden">
                       <AppImage
                       src={d.image}
@@ -693,9 +591,7 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                       fill
                       className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
                       sizes="(max-width: 640px) 100vw, 33vw" />
-                    
                       <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent" />
-                      {/* Tags */}
                       <div className="absolute top-4 left-4 flex flex-wrap gap-1.5">
                         {d.tags.slice(0, 2).map((tag) =>
                       <span key={tag} className="px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider border border-white/20">
@@ -705,11 +601,10 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
                       </div>
                     </div>
 
-                    {/* Info */}
                     <div className="p-5">
                       <p className="font-bold text-base text-white mb-0.5">{d.name}</p>
                       <p className="text-xs text-accent font-semibold mb-1">{d.title}</p>
-                      <p className="text-xs text-white/60">{d.experience} experience</p>
+                      <p className="text-xs text-white/60">{d.experience} {t.dentistPage.experienceLabel}</p>
 
                       <div className="mt-4 flex items-center justify-between">
                         <span className="text-xs font-bold text-white/50 uppercase tracking-wider">{t.dentists.viewProfile}</span>
@@ -728,5 +623,4 @@ export default function DentistPage({ params }: {params: Promise<{slug: string;}
       </main>
       <Footer />
     </>);
-
 }
